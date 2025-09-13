@@ -1,0 +1,197 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: "DM Sans", sans-serif;
+}
+
+.min-100vh{
+    min-height: 100vh;
+}
+
+.items-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    max-width: 1140px;
+    padding-left: 12px;
+    padding-right: 12px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.main-row{
+    display: flex;
+    padding-left: -12px;
+    padding-right: -12px;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+.text{
+    display: flex;
+    justify-content: flex-start;
+    padding-left: 12px;
+    padding-bottom: 24px;
+}
+
+.row-2{
+    display: flex;
+    
+}
+
+.col-8{
+    width: 60%;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+h1{
+    font-family: DM Sans;
+font-weight: 700;
+font-size: 42px;
+line-height: 52px;
+letter-spacing: -0.4px;
+
+    color: #1E0E62;
+}
+
+
+.content{
+    display: flex;
+    padding: 12px 12px;
+    background-color: #EBEAED;
+    border-radius: 10px;
+}
+
+.col-4{
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+h3{
+    font-family: Inconsolata;
+font-weight: 400;
+font-size: 16px;
+color: #1E0E62;
+line-height: 22px;
+letter-spacing: 0px;
+
+}
+.flex{
+    
+    display: flex;
+   column-gap: 8px;
+ align-items: center;
+}
+
+h5{
+    font-family: DM Sans;
+font-weight: 700;
+font-size: 14px;
+color: #1E0E62;
+line-height: 26px;
+letter-spacing: 2px;
+text-transform: uppercase;
+
+}
+h6{
+    display: flex;
+    font-family: DM Sans;
+font-weight: 400;
+font-size: 16px;
+color: #15143966;
+line-height: 26px;
+letter-spacing: 0px;
+
+}
+
+button{
+    width: 80px;
+    height: 40px;
+    border-radius: 100px;
+    padding: 9px;
+    border: none;
+    background-color: white;
+    border: 2px solid #EBEAED
+    
+}
+.btn{
+    margin-top: 12px;
+    display: flex;
+    margin-left: 86%;
+}
+
+
+
+@media (max-width: 992px) {
+    .container {
+        max-width: 90%;
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+    .main-row {
+        flex-direction: column;
+        padding-left: 0;
+        padding-right: 0;
+    }
+    .text {
+        justify-content: center;
+        padding-left: 0;
+        padding-bottom: 16px;
+        text-align: center;
+    }
+    .row-2 {
+        flex-direction: column;
+        gap: 24px;
+    }
+    .col-8, .col-4 {
+        width: 100%;
+        padding-left: 0;
+        padding-right: 0;
+    }
+    .btn {
+        margin-left: auto;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 576px) {
+    h1 {
+        font-size: 28px;
+        line-height: 36px;
+    }
+    h3 {
+        font-size: 14px;
+        line-height: 20px;
+    }
+    h5 {
+        font-size: 12px;
+        line-height: 20px;
+    }
+    h6 {
+        font-size: 14px;
+        line-height: 22px;
+    }
+    button {
+        width: 70px;
+        height: 36px;
+        padding: 8px;
+    }
+    .btn {
+        margin-left: auto;
+        justify-content: center;
+        margin-top: 8px;
+    }
+    .content {
+        padding: 8px;
+    }
+}
